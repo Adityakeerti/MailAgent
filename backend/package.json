@@ -1,0 +1,24 @@
+{
+  "name": "student-gmail-classifier-backend",
+  "version": "1.0.0",
+  "description": "Backend for Student Gmail Classifier — OAuth 2.0 + Gmail API + rule-based email categorization",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
